@@ -46,18 +46,18 @@ const EntityFilter = ({ onChange }) => {
     return (
         <div className="sidebar-filter">
             <h3>ENTIDADES</h3>
+            <select
+            className="entity-select"
+            value={selected}
+            onChange={(e) => handleChange(e.target.value)}
+            aria-label="Seleccionar entidad"
+            >
             {entities.map((entity) => (
-                <label key={entity} className="radio-label">
-                    <input
-                        type="radio"
-                        name="entity"
-                        value={entity}
-                        checked={selected === entity}
-                        onChange={() => handleChange(entity)}
-                    />
-                    {entity}
-                </label>
+                <option key={entity} value={entity}>
+                {entity}
+                </option>
             ))}
+            </select>
         </div>
     );
 };

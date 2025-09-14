@@ -1,6 +1,6 @@
 .sidebar-filter {
   min-width: 200px;
-  max-width: 240px;
+  max-width: 280px;
   height: 100%;
   background-color: #DDE1E6;
   padding: 20px;
@@ -11,16 +11,30 @@
   font-weight: 25px;
   margin-bottom: 25px;
 }
-
-.radio-label {
-  display: flex;
-  text-align: left;
-  margin-bottom: 13px;
+.entity-select {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 16px;
   font-weight: 450;
-  font-size: 17px;
+  background-color: white;
+  border: 2px solid #878D96;
+  border-radius: 6px;
   cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s ease;
 }
 
-.radio-label input {
-  margin-right: 10px;
+.entity-select:hover {
+  border-color: #525862;
 }
+
+.entity-select:focus {
+  border-color: #525862;
+  box-shadow: none;
+}
+
+.entity-select option {
+  padding: 10px;
+  font-size: 16px;
+}
+
